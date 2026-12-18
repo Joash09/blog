@@ -10,6 +10,12 @@ Given my entirely unnecessary but irresistible urge to build everything from scr
 
 PS: The 3D models are interactable - enjoy!
 
+## Tool chest
+
+![Toolchest front](/furniture/toolchest_front.jpeg)
+![Toolchest back](/furniture/toolchest_back.jpeg)
+![Toolchest inside](/furniture/toolchest_inside.jpeg)
+
 ## Angle adjustable book stand
 
 ![Bookstand in action](/furniture/bookstand_in_action.jpeg)
